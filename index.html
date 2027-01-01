@@ -1,72 +1,36 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d18">
-  <meta name="description" content="DANEX Corporação — criação de sites, aplicativos e soluções digitais para empresas e comércios.">
-  <title>DANEX Corporação | Sua ideia, nossa tecnologia.</title>
-  <style>
-    :root{color-scheme:dark;--bg:#080d18;--surface:#101a2b;--line:#263650;--blue:#4b91ff;--cyan:#68d7ed;--white:#f5f8ff;--muted:#aab8cc}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#17345c 0,transparent 38%),var(--bg);color:var(--white);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-    a{color:inherit}.wrap{width:min(1120px,90%);margin:auto}
-    header{min-height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff16}
-    .brand{font-weight:900;font-size:1.35rem;letter-spacing:.13em;text-decoration:none}.brand b{color:var(--cyan)}nav{display:flex;gap:28px}nav a{text-decoration:none;color:var(--muted);font-size:.94rem}nav a:hover{color:white}
-    .hero{padding:110px 0 100px;max-width:850px}.tag{display:inline-flex;align-items:center;gap:9px;color:#9bc5ff;font-size:.76rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.tag:before{content:"";width:24px;height:2px;background:var(--cyan)}
-    h1{font-size:clamp(3rem,8vw,6.3rem);line-height:.99;letter-spacing:-.065em;margin:24px 0}.hero h1 span{background:linear-gradient(100deg,#fff 15%,#8fc2ff 75%,#70e0ee);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .lead{max-width:680px;color:var(--muted);font-size:clamp(1.05rem,2vw,1.2rem)}
-    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:750;border:1px solid var(--line);transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.primary{background:linear-gradient(110deg,#347cf0,#2864d5);border-color:#4388fa;box-shadow:0 10px 35px #2469d544}.secondary{color:#d7e3f5;background:#ffffff08}
-    .hero-note{margin-top:54px;display:flex;gap:12px;align-items:center;color:#8092aa;font-size:.84rem}.orb{width:9px;height:9px;border-radius:50%;background:#65d8c1;box-shadow:0 0 15px #65d8c1}
-    section{padding:66px 0}.section-kicker{color:var(--cyan);font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.12;margin:10px 0 12px}.intro{color:var(--muted);max-width:680px;margin:0}
-    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:34px}.card{padding:25px 22px;min-height:205px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#142238,#0d1625);transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:#477fc4}
-    .number{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.12em}.card h3{font-size:1.12rem;margin:22px 0 8px}.card p{color:var(--muted);font-size:.92rem;margin:0}
-    .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about-panel{padding:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#14243b,#0d1523)}.about-panel strong{font-size:1.2rem}.about-panel p{color:var(--muted);margin-bottom:0}
-    .contact{padding:42px;border-radius:20px;border:1px solid #31517b;background:linear-gradient(115deg,#142d4e,#101a2a)}.contact p{color:#c1cfe1;max-width:650px}.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.contact-info{margin-top:22px;color:#aebed2;font-size:.94rem}.contact-info a{color:#d9eaff;text-decoration:none}.contact-info a:hover{text-decoration:underline}
-    footer{margin-top:60px;padding:27px 0;border-top:1px solid #ffffff18;color:#8292a9;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
-    @media(max-width:560px){header{padding:12px 0;gap:14px;align-items:flex-start;flex-direction:column}nav{gap:18px;flex-wrap:wrap}nav a{font-size:.85rem}.hero{padding:78px 0 65px}.cards{grid-template-columns:1fr}.card{min-height:auto}.contact{padding:27px 22px}section{padding:48px 0}}
-  </style>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="DANETHcorporacao — criação de sites, aplicativos e soluções digitais.">
+<title>DANETHcorporacao | Tecnologia que aproxima</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--line:#39352c;--gold:#d8b45b;--silver:#d5d9df;--white:#f7f5ef;--muted:#b7b2a6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#40331955,transparent 42%),var(--bg);color:var(--white);font:16px/1.65 Inter,system-ui,Arial,sans-serif}a{color:inherit}.wrap{width:min(1120px,90%);margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}.brand{font-weight:950;letter-spacing:.1em;text-decoration:none;font-size:1.2rem}.brand span{color:var(--gold)}nav{display:flex;gap:26px}nav a{text-decoration:none;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--gold)}
+.hero{padding:112px 0 95px;max-width:900px}.eyebrow,.kicker{color:var(--gold);font-size:.75rem;font-weight:850;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:25px;height:2px;background:var(--gold);vertical-align:middle;margin-right:10px}
+h1{font-size:clamp(3.2rem,8vw,6.5rem);line-height:.98;letter-spacing:-.065em;margin:24px 0}h1 span{background:linear-gradient(100deg,#fff 5%,var(--silver) 42%,var(--gold) 95%);background-clip:text;color:transparent}.lead{max-width:690px;color:var(--muted);font-size:1.13rem}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;padding:13px 20px;border-radius:8px;text-decoration:none;font-weight:800;border:1px solid var(--line)}.primary{background:linear-gradient(110deg,#b38b35,#ead18a);color:#17130a;border-color:#e2c475}.secondary{color:var(--silver);background:#ffffff08}.note{margin-top:42px;color:#9c988e;font-size:.88rem}
+section{padding:65px 0}.kicker{margin-bottom:9px}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:8px 0 14px}.intro{color:var(--muted);max-width:680px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:34px}.card{padding:24px 21px;min-height:205px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(145deg,#1b1a17,#101010)}.num{color:var(--gold);font-size:.78rem;font-weight:900;letter-spacing:.13em}.card h3{margin:22px 0 8px;font-size:1.1rem}.card p{color:var(--muted);font-size:.92rem;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.panel{border:1px solid var(--line);border-radius:14px;padding:30px;background:linear-gradient(145deg,#211d14,#121212)}.panel strong{color:var(--silver);font-size:1.15rem}.panel p{color:var(--muted);margin-bottom:0}
+.portfolio{border:1px dashed #6d5b32;border-radius:14px;padding:30px;margin-top:30px;color:var(--muted);background:#d8b45b08}.contact{padding:42px;border-radius:16px;border:1px solid #66552f;background:linear-gradient(115deg,#292113,#131313)}.contact p{color:var(--muted);max-width:650px}.contact-info{margin-top:20px;color:var(--silver);font-size:.92rem}.contact-info a{text-decoration:none}
+footer{margin-top:55px;padding:25px 0;border-top:1px solid #ffffff18;color:#918c80;font-size:.86rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
+@media(max-width:560px){header{height:auto;padding:17px 0;align-items:flex-start;gap:13px;flex-direction:column}nav{gap:17px;flex-wrap:wrap}.hero{padding:78px 0 65px}.cards{grid-template-columns:1fr}.card{min-height:auto}.contact{padding:27px 22px}section{padding:48px 0}}
+</style></head>
 <body>
-  <header class="wrap">
-    <a class="brand" href="#" aria-label="DANEX Corporação início">DANEX<b>.</b></a>
-    <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Orçamento e contato</a></nav>
-  </header>
-  <main>
-    <section class="wrap hero">
-      <div class="tag">Tecnologia e desenvolvimento digital</div>
-      <h1>Sua ideia,<br><span>nossa tecnologia.</span></h1>
-      <p class="lead">Criamos soluções digitais para aproximar empresas de seus clientes. Sites, aplicativos e manutenção de software com foco no que seu negócio realmente precisa.</p>
-      <div class="actions"><a class="btn primary" href="#contato">Solicitar orçamento ↗</a><a class="btn secondary" href="#servicos">Explorar soluções</a></div>
-      <div class="hero-note"><span class="orb"></span> Soluções digitais para empresas e pequenos negócios</div>
-    </section>
-    <section class="wrap" id="servicos">
-      <div class="section-kicker">O que fazemos</div><h2>Tecnologia que trabalha<br>pelo seu negócio.</h2>
-      <p class="intro">Do primeiro site à evolução de um sistema, ajudamos sua empresa a dar o próximo passo no digital.</p>
-      <div class="cards">
-        <article class="card"><div class="number">01 / WEB</div><h3>Criação de sites</h3><p>Sites profissionais, rápidos e adaptados para celulares, tablets e computadores, para apresentar sua empresa e atrair clientes.</p></article>
-        <article class="card"><div class="number">02 / APP</div><h3>Aplicativos</h3><p>Aplicativos e experiências digitais pensados para facilitar o dia a dia dos clientes e da sua equipe.</p></article>
-        <article class="card"><div class="number">03 / CODE</div><h3>Sistemas e software</h3><p>Soluções digitais personalizadas para organizar processos e atender às necessidades do seu negócio.</p></article>
-        <article class="card"><div class="number">04 / CARE</div><h3>Manutenção e suporte</h3><p>Correções, atualizações e acompanhamento para manter seu site ou sistema funcionando.</p></article>
-      </div>
-    </section>
-    <section class="wrap about" id="sobre">
-      <div><div class="section-kicker">Sobre a DANEX</div><h2>Simples para começar.<br>Pronta para evoluir.</h2><p class="intro">Acreditamos que a tecnologia deve ser útil, acessível e construída em etapas. Nosso objetivo é ajudar pequenos negócios e empresas a crescer com ferramentas digitais.</p></div>
-      <div class="about-panel"><strong>Uma parceria para sua evolução digital.</strong><p>Entendemos sua necessidade, planejamos a solução e desenvolvemos com clareza em cada etapa. Cada projeto começa com uma conversa para entender seus objetivos.</p></div>
-    </section>
-    <section class="wrap" id="contato">
-      <div class="contact">
-        <div class="section-kicker">Vamos conversar</div><h2>Sua próxima ideia começa aqui.</h2>
-        <p>Precisa de um site, aplicativo ou sistema para sua empresa? Fale com a DANEX e conte o que você tem em mente. Vamos conversar sobre seu projeto e preparar um orçamento.</p>
-        <div class="contact-links">
-          <a class="btn primary" href="https://wa.me/5547992862110?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20DANEX%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer">Solicitar orçamento pelo WhatsApp ↗</a>
-          <a class="btn secondary" href="mailto:danetehgamer5@gmail.com?subject=Or%C3%A7amento%20-%20DANEX%20Corporação">Enviar e-mail</a>
-        </div>
-        <div class="contact-info">WhatsApp: <a href="https://wa.me/5547992862110" target="_blank" rel="noopener noreferrer">+55 (47) 99286-2110</a><br>E-mail: <a href="mailto:danetehgamer5@gmail.com">danetehgamer5@gmail.com</a></div>
-      </div>
-    </section>
-  </main>
-  <footer><div class="wrap foot"><span>© <span id="year"></span> DANEX Corporação.</span><span>Sua ideia, nossa tecnologia.</span></div></footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+<header class="wrap"><a class="brand" href="#">DANETH<span>.</span></a><nav><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#portfolio">Portfólio</a><a href="#contato">Contato</a></nav></header>
+<main>
+<section class="wrap hero"><div class="eyebrow">Tecnologia e desenvolvimento digital</div><h1>Sua ideia.<br><span>Nosso próximo passo.</span></h1><p class="lead">Criamos soluções digitais para aproximar negócios e pessoas. Desenvolvemos sites profissionais e, conforme sua necessidade, aplicativos, sistemas e suporte tecnológico.</p><div class="actions"><a class="btn primary" href="#contato">Solicitar orçamento ↗</a><a class="btn secondary" href="#servicos">Conhecer serviços</a></div><div class="note">Soluções digitais para empresas, comerciantes, profissionais autônomos e pessoas.</div></section>
+<section class="wrap" id="servicos"><div class="kicker">O que fazemos</div><h2>Tecnologia que trabalha<br>pelo seu negócio.</h2><p class="intro">Começamos entendendo sua necessidade e construímos a solução em etapas, com clareza e atenção ao resultado.</p><div class="cards">
+<article class="card"><div class="num">01 / WEB</div><h3>Criação de sites</h3><p>Sites modernos, responsivos e preparados para apresentar sua empresa e conquistar clientes.</p></article>
+<article class="card"><div class="num">02 / APP</div><h3>Aplicativos</h3><p>Experiências digitais pensadas para facilitar o atendimento e o dia a dia do seu público.</p></article>
+<article class="card"><div class="num">03 / SYSTEMS</div><h3>Sistemas digitais</h3><p>Ferramentas sob medida para organizar processos e apoiar o crescimento do negócio.</p></article>
+<article class="card"><div class="num">04 / CARE</div><h3>Manutenção e suporte</h3><p>Atualizações, correções e melhorias para manter seus projetos funcionando.</p></article></div></section>
+<section class="wrap about" id="sobre"><div><div class="kicker">Sobre a DANETH</div><h2>Ideias transformadas<br>em soluções digitais.</h2><p class="intro">A DANETHcorporacao acredita que tecnologia deve ser útil, acessível e feita para resolver problemas reais. Nosso foco é ajudar negócios de todos os tamanhos a fortalecer sua presença digital.</p></div><div class="panel"><strong>Do planejamento à evolução.</strong><p>Conversamos sobre seu objetivo, definimos os próximos passos e desenvolvemos uma solução alinhada à sua realidade.</p></div></section>
+<section class="wrap" id="portfolio"><div class="kicker">Nossos trabalhos</div><h2>Projetos em destaque.</h2><p class="intro">Aqui ficará a galeria dos sites, sistemas, imagens e vídeos dos projetos realizados pela DANETH.</p><div class="portfolio">Portfólio em preparação — os trabalhos serão adicionados assim que as fotos e materiais forem enviados.</div></section>
+<section class="wrap" id="contato"><div class="contact"><div class="kicker">Vamos conversar</div><h2>Seu projeto começa com uma conversa.</h2><p>Conte o que você precisa. Vamos entender sua ideia e preparar uma proposta para transformar seu projeto em realidade.</p><div class="actions"><a class="btn primary" href="https://wa.me/5547992862110?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20DANETHcorporacao%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar pelo WhatsApp ↗</a><a class="btn secondary" href="mailto:danetehgamer5@gmail.com?subject=Or%C3%A7amento%20DANETHcorporacao">Enviar e-mail</a></div><div class="contact-info">WhatsApp: +55 (47) 99286-2110<br>E-mail: danetehgamer5@gmail.com</div></div></section>
+</main><footer><div class="wrap foot"><span>© <span id="year"></span> DANETHcorporacao.</span><span>Tecnologia para o próximo passo.</span></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
